@@ -135,15 +135,15 @@ export function Footer() {
                   <li className="flex items-start gap-3">
                     <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#b8964b]" />
                     <span className="text-sm text-white/60">
-                      Jaipur, Rajasthan
+                      Plot 100-101, Shakti Sarover, Sringrapura, Narayan Vihar, Jaipur, Rajasthan
                       <br />
                       India
                     </span>
                   </li>
                   <li className="flex items-center gap-3">
                     <Phone className="h-4 w-4 text-[#b8964b]" />
-                    <a href="tel:+919649431555" className="text-sm text-white/60 transition-colors hover:text-white">
-                      +91 96494 31555
+                    <a href="tel:+918058571020" className="text-sm text-white/60 transition-colors hover:text-white">
+                      +91 8058571020
                     </a>
                   </li>
                   <li className="flex items-center gap-3">
@@ -152,7 +152,7 @@ export function Footer() {
                       href="mailto:contact@aviore.space"
                       className="text-sm text-white/60 transition-colors hover:text-white"
                     >
-                      contact@aviore.space
+                      contact@aviore.space | deepakjain1904@gmail.com
                     </a>
                   </li>
                 </ul>
