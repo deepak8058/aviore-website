@@ -19,18 +19,18 @@ const contactInfo = [
   {
     icon: MapPin,
     title: "Visit Us",
-    lines: ["Jaipur, Rajasthan", "India"],
+    lines: ["Plot 100-101, Shakti Sarover, Sringarpura", "Narayan Vihar, Jaipur, Rajasthan", "India"],
   },
   {
     icon: Phone,
     title: "Call Us",
-    lines: ["+91 96494 31555"],
-    href: "tel:+919649431555",
+    lines: ["+91 8058571020"],
+    href: "tel:+918058571020",
   },
   {
     icon: Mail,
     title: "Email Us",
-    lines: ["shashank@aviore.space", "contact@aviore.space"],
+    lines: ["deepakjain1904@gmail.com", "contact@aviore.space"],
   },
   {
     icon: Clock,
